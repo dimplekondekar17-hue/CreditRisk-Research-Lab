@@ -1,0 +1,130 @@
+{
+  "excluded_constant_or_empty": [
+    "BUREAU_COUNT",
+    "BUREAU_MEAN_DAYS",
+    "PREVIOUS_COUNT",
+    "PREVIOUS_MEAN_APPLICATION",
+    "INSTALLMENT_COUNT",
+    "INSTALLMENT_MEAN_DELAY"
+  ],
+  "mode": "random split diagnostic",
+  "reference_rows": 5000,
+  "current_rows": 5000,
+  "features": {
+    "AMT_INCOME_TOTAL": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.014000000000000012,
+      "p_value": 0.7112889960315587
+    },
+    "AMT_CREDIT": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.013600000000000001,
+      "p_value": 0.7442740260220542
+    },
+    "AMT_ANNUITY": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.016400000000000026,
+      "p_value": 0.5120142730148939
+    },
+    "AMT_GOODS_PRICE": {
+      "reference_missing": 0.0008,
+      "current_missing": 0.001,
+      "ks_statistic": 0.020287020407116496,
+      "p_value": 0.2513068385437039
+    },
+    "DAYS_EMPLOYED": {
+      "reference_missing": 0.1816,
+      "current_missing": 0.1758,
+      "ks_statistic": 0.027443122665469222,
+      "p_value": 0.08837895588934278
+    },
+    "CNT_CHILDREN": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.018399999999999972,
+      "p_value": 0.36574412679100876
+    },
+    "CNT_FAM_MEMBERS": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.018799999999999928,
+      "p_value": 0.33994536027287675
+    },
+    "NAME_CONTRACT_TYPE": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "total_variation": 0.0020000000000000018
+    },
+    "NAME_INCOME_TYPE": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "total_variation": 0.010600000000000026
+    },
+    "NAME_EDUCATION_TYPE": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "total_variation": 0.011399999999999987
+    },
+    "NAME_HOUSING_TYPE": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "total_variation": 0.005000000000000007
+    },
+    "OCCUPATION_TYPE": {
+      "reference_missing": 0.3154,
+      "current_missing": 0.3078,
+      "total_variation": 0.03602379437229821
+    },
+    "BUREAU_COUNT": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "BUREAU_MEAN_DAYS": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "PREVIOUS_COUNT": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "PREVIOUS_MEAN_APPLICATION": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "INSTALLMENT_COUNT": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "INSTALLMENT_MEAN_DELAY": {
+      "reference_missing": 1.0,
+      "current_missing": 1.0,
+      "total_variation": 0.0
+    },
+    "CREDIT_INCOME": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.017400000000000082,
+      "p_value": 0.43549127415019256
+    },
+    "ANNUITY_INCOME": {
+      "reference_missing": 0.0,
+      "current_missing": 0.0,
+      "ks_statistic": 0.01419999999999999,
+      "p_value": 0.6945834812298466
+    },
+    "CREDIT_GOODS": {
+      "reference_missing": 0.0008,
+      "current_missing": 0.001,
+      "ks_statistic": 0.02273706853370583,
+      "p_value": 0.14728999878649315
+    }
+  }
+}
