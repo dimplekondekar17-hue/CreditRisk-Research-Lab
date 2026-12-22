@@ -1,0 +1,10 @@
+{
+  "application_train.csv": {
+    "bytes": 166133370,
+    "sha256": "52e96b895b1112e1c853f670e58372719c8441c5ed1c57ac2f7fad559d784f5f"
+  },
+  "bureau.csv": {
+    "bytes": 170016717,
+    "sha256": "9d799143423f280720cf51c1bfbbab2a0422da8ff2763335bb30bf43155494f7"
+  }
+}
