@@ -1,0 +1,8 @@
+-r requirements.txt
+optuna>=4,<5
+mlflow>=3,<4
+dvc>=3,<4
+evidently>=0.7,<1
+pytest>=8,<10
+httpx>=0.27,<1
+ruff>=0.9,<1

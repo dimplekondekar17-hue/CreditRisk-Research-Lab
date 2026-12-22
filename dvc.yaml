@@ -1,0 +1,14 @@
+stages:
+  train:
+    cmd: python -m creditlab.experiment --data data/application_train.csv --history-dir data --advanced --tune 3 --tune-model xgboost --mlflow --output-root runs/dvc-training
+    deps:
+      - data/application_train.csv
+      - data/bureau.csv
+      - creditlab/data.py
+      - creditlab/model.py
+      - creditlab/experiment.py
+      - requirements.txt
+      - requirements-research.txt
+    outs:
+      - runs/dvc-training/artifacts
+      - runs/dvc-training/reports
